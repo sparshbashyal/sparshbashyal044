@@ -1,0 +1,4 @@
+Asha: Pass
+Bikash: Fail
+Chandra: Pass
+Class Average: 62.33
